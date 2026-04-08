@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Minha Futura Namorada ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    h1 {
+        margin-top: 50px;
+        font-size: 40px;
+        color: white;
+        text-shadow: 2px 2px 5px #ff4d6d;
+    }
+
+    img {
+        margin-top: 20px;
+        width: 300px;
+        border-radius: 20px;
+        box-shadow: 0 0 20px pink;
+    }
+
+    .heart {
+        position: absolute;
+        color: red;
+        font-size: 20px;
+        animation: subir 5s linear infinite;
+    }
+
+    @keyframes subir {
+        0% {
+            transform: translateY(100vh);
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-10vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>💖 Minha futura namorada 💖</h1>
+
+<img src="foto.jpg" alt="Minha futura namorada">
+
+<script>
+    function criarCoracao() {
+        const coracao = document.createElement("div");
+        coracao.classList.add("heart");
+        coracao.innerHTML = "❤️";
+
+        coracao.style.left = Math.random() * 100 + "vw";
+        coracao.style.fontSize = (Math.random() * 20 + 10) + "px";
+
+        document.body.appendChild(coracao);
+
+        setTimeout(() => {
+            coracao.remove();
+        }, 5000);
+    }
+
+    setInterval(criarCoracao, 300);
+</script>
+
+</body>
+</html>
